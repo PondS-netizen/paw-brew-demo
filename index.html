@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paw &amp; Brew Café — คาเฟ่สัตว์เลี้ยง &amp; กาแฟสเปเชียลตี้</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">🐾</span>
+        <span>Paw &amp; Brew</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="เปิดเมนูนำทาง">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="เมนูหลัก">
+        <a href="#highlights">จุดเด่น</a>
+        <a href="#menu">เมนูแนะนำ</a>
+        <a href="#rules">มารยาทคาเฟ่</a>
+        <a href="#contact">ติดต่อ</a>
+        <button type="button" class="btn btn-primary btn-sm" id="openBookingBtn">จองที่นั่ง</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Pet-Friendly Specialty Café</p>
+          <h1>จิบกาแฟดีๆ ในมุมสงบ<br />ที่ต้อนรับทั้งคุณและน้องๆ</h1>
+          <p class="lead">
+            พื้นที่พักผ่อนสำหรับคนรักกาแฟและสัตว์เลี้ยง ออกแบบโซนแยกชัดเจน ปลอดภัย สะอาด
+            และมีขนมโฮมเมดสูตรปลอดภัยสำหรับน้องหมา-น้องแมว
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="heroBookingBtn">จองโต๊ะล่วงหน้า</button>
+            <a href="#menu" class="btn btn-ghost">ดูเมนูแนะนำ</a>
+          </div>
+          <ul class="hero-stats" aria-label="ข้อมูลร้าน">
+            <li><strong>08:30–20:00</strong><span>เปิดทุกวัน</span></li>
+            <li><strong>2 โซน</strong><span>Indoor &amp; Garden</span></li>
+            <li><strong>100%</strong><span>ขนมสัตว์เลี้ยงไร้สารปรุงแต่ง</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-label="ตัวอย่างบัตรแนะนำร้าน">
+          <div class="hero-visual">
+            <div class="badge-float">Pet Safe Menu</div>
+            <p class="visual-title">Morning Brew &amp; Treat Set</p>
+            <p class="visual-sub">Dirty Coffee + อกไก่นึ่งโรยงาสำหรับน้อง</p>
+          </div>
+          <div class="hero-card-footer">
+            <div>
+              <span class="meta-label">ช่วงเวลาแนะนำ</span>
+              <strong>09:00–11:30 น.</strong>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="cardBookingBtn">จองรอบนี้</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="highlights">
+      <div class="container">
+        <div class="section-head">
+          <h2>ทำไมลูกค้าถึงกลับมาซ้ำ</h2>
+          <p>ใส่ใจทั้งประสบการณ์ของเจ้าของและสวัสดิภาพของสัตว์เลี้ยง</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>แยกโซนชัดเจน</h3>
+            <p>แบ่งพื้นที่โซนแอร์สำหรับคนรักแมว และโซนสวนร่มรื่นสำหรับพาน้องหมาเดินเล่น ลดความเครียด</p>
+          </article>
+          <article class="card">
+            <h3>มาตรฐานความสะอาด</h3>
+            <p>ทำความสะอาดพื้นผิวและฆ่าเชื้อด้วยน้ำยาปลอดภัยต่อสัตว์เลี้ยงทุกรอบเวลา พร้อมจุดล้างมือแยก</p>
+          </article>
+          <article class="card">
+            <h3>พร้อมรับมือฉุกเฉิน</h3>
+            <p>มีชุดปฐมพยาบาลเบื้องต้นและรายชื่อคลินิกสัตวแพทย์ใกล้เคียงประจำเคาน์เตอร์ตลอดเวลา</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <h2>เมนูแนะนำ</h2>
+          <p>เลือกกรองดูตามหมวดหมู่ได้ทันที</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="หมวดหมู่เมนู">
+          <button type="button" class="filter-btn is-active" data-filter="all">ทั้งหมด</button>
+          <button type="button" class="filter-btn" data-filter="coffee">เครื่องดื่ม</button>
+          <button type="button" class="filter-btn" data-filter="bakery">เบเกอรี่</button>
+          <button type="button" class="filter-btn" data-filter="pet">เมนูของน้อง</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-item" data-category="coffee">
+            <div class="menu-top">
+              <h3>Paw Dirty Latte</h3>
+              <span class="price">฿115</span>
+            </div>
+            <p>เอสเพรสโซช็อตเข้มข้นท็อปนมเย็นสูตรละมุน หอมคาราเมลอ่อนๆ</p>
+          </article>
+
+          <article class="menu-item" data-category="coffee">
+            <div class="menu-top">
+              <h3>Yuzu Cold Brew</h3>
+              <span class="price">฿105</span>
+            </div>
+            <p>กาแฟสกัดเย็น 18 ชั่วโมง ผสานน้ำส้มยูซุสดชื่น ไม่เปรี้ยวโดด</p>
+          </article>
+
+          <article class="menu-item" data-category="bakery">
+            <div class="menu-top">
+              <h3>Shokupan Toast</h3>
+              <span class="price">฿95</span>
+            </div>
+            <p>ขนมปังนมสดปิ้งเนยกรอบนอกนุ่มใน เสิร์ฟพร้อมแยมโฮมเมด</p>
+          </article>
+
+          <article class="menu-item" data-category="pet">
+            <div class="menu-top">
+              <h3>Steamed Chicken Bites</h3>
+              <span class="price">฿65</span>
+            </div>
+            <p>อกไก่นึ่งไม่ปรุงรส หั่นชิ้นพอดีคำ เหมาะสำหรับสุนัขและแมว</p>
+          </article>
+
+          <article class="menu-item" data-category="pet">
+            <div class="menu-top">
+              <h3>Salmon Paw Muffin</h3>
+              <span class="price">฿75</span>
+            </div>
+            <p>เค้กนึ่งปลาแซลมอนและฟักทอง ปราศจากน้ำตาลและสารกันบูด</p>
+          </article>
+
+          <article class="menu-item" data-category="bakery">
+            <div class="menu-top">
+              <h3>Matcha Basque Cheese</h3>
+              <span class="price">฿135</span>
+            </div>
+            <p>ชีสเค้กหน้าไหม้รสชาเขียวมัทฉะ เนื้อเนียนละลายในปาก</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rules">
+      <div class="container">
+        <div class="section-head">
+          <h2>ข้อตกลงเบื้องต้นก่อนพาน้องมา</h2>
+          <p>เพื่อให้น้องๆ ทุกตัวอยู่ร่วมกันได้อย่างสบายใจ</p>
+        </div>
+        <div class="rules-list">
+          <div class="rule-row">
+            <span class="rule-num">01</span>
+            <div>
+              <h3>มีสายจูง กระเป๋า หรือรถเข็น</h3>
+              <p>รบกวนควบคุมน้องให้อยู่ในระยะสายตาตลอดเวลา โดยเฉพาะช่วงเปลี่ยนโซน</p>
+            </div>
+          </div>
+          <div class="rule-row">
+            <span class="rule-num">02</span>
+            <div>
+              <h3>สุขภาพแข็งแรงและไม่แสดงอาการก้าวร้าว</h3>
+              <p>งดพาน้องที่กำลังป่วย มีปรสิต หรืออยู่ในช่วงฮีท เพื่อความปลอดภัยของทุกฝ่าย</p>
+            </div>
+          </div>
+          <div class="rule-row">
+            <span class="rule-num">03</span>
+            <div>
+              <h3>เตรียมแผ่นรองซับหากจำเป็น</h3>
+              <p>ทางร้านมีถุงเก็บมูลและจุดทิ้งแยกให้ แต่หากน้องมีแนวโน้มขับถ่ายไม่เป็นที่ แนะนำให้ใส่ผ้าอ้อม</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>ติดต่อ / สอบถามรอบจอง</h2>
+          <p class="lead-sm">
+            ต้องการจัดมีตติ้งกลุ่มเล็ก หรือสอบถามพื้นที่จอดรถสำหรับรถเข็นสัตว์เลี้ยง ส่งข้อความไว้ได้เลยครับ
+          </p>
+          <ul class="contact-meta">
+            <li><strong>ที่ตั้ง:</strong> ซอยร่มเกล้า / โซนคาเฟ่ชุมชน</li>
+            <li><strong>โทร:</strong> 095-358-2734</li>
+            <li><strong>อีเมล:</strong> kaydi770s0@pawandbrew.example</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <label>
+            ชื่อผู้ติดต่อ
+            <input type="text" name="name" placeholder="เช่น คุณกิตติ" required />
+          </label>
+          <label>
+            อีเมลหรือเบอร์โทร
+            <input type="text" name="contact" placeholder="you@example.com หรือ 08x-xxx-xxxx" required />
+          </label>
+          <label>
+            ข้อความ
+            <textarea name="message" rows="4" placeholder="ระบุจำนวนคน จำนวนน้อง และช่วงเวลาที่สนใจ" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">ส่งข้อความ</button>
+          <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Paw &amp; Brew Café — Sample Landing Page for Portfolio</p>
+      <a href="#top">กลับขึ้นด้านบน</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" hidden>
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="bookingTitle">จองที่นั่งล่วงหน้า</h2>
+        <button type="button" class="icon-btn" id="closeBookingBtn" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+      <form id="bookingForm" class="modal-form">
+        <label>
+          โซนที่ต้องการ
+          <select name="zone">
+            <option value="Indoor Cat-Friendly">Indoor (โซนแอร์ / ต้อนรับน้องแมว)</option>
+            <option value="Garden Dog-Friendly">Garden (โซนสวน / ต้อนรับน้องหมา)</option>
+          </select>
+        </label>
+        <div class="form-row-2">
+          <label>
+            จำนวนผู้เข้าใช้บริการ
+            <input type="number" name="guests" min="1" max="10" value="2" required />
+          </label>
+          <label>
+            จำนวนสัตว์เลี้ยง
+            <input type="number" name="pets" min="0" max="5" value="1" required />
+          </label>
+        </div>
+        <label>
+          วันที่และเวลา
+          <input type="datetime-local" name="datetime" required />
+        </label>
+        <button type="submit" class="btn btn-primary">ยืนยันคำขอจอง</button>
+        <p class="form-status" id="bookingStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
